@@ -1,0 +1,48 @@
+# Simple Website – Light and Dark Mode
+
+A beginner-level front-end development project demonstrating the fundamentals of HTML, CSS and JavaScript through a simple interactive website.
+
+## Features
+
+- Light and dark theme switching
+- Interactive button using JavaScript
+- Dynamic button text
+- CSS custom properties
+- DOM manipulation and event handling
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
+
+## Project Structure
+
+| File | Description |
+| --- | --- |
+| `index.html` | Website structure and content |
+| `main.css` | Visual styling and colour themes |
+| `apps.js` | Theme switching functionality |
+
+## Getting Started
+
+1. Clone or download the repository.
+2. Open `index.html` in a web browser.
+3. Click the theme button to switch between light and dark mode.
+
+## Learning Outcomes
+
+- HTML structure and CSS styling
+- JavaScript fundamentals
+- DOM manipulation
+- Event listeners
+- Dynamic CSS class switching
+
+## Author
+
+Tony Lindelöf
+
+Business Information Technology student at Laurea University of Applied Sciences.
+
+[LinkedIn](https://www.linkedin.com/in/tony-lindelof/)
